@@ -3,7 +3,7 @@
 BASE_IMAGE_REPOSITORY := wodby/drupal-php
 BASE_IMAGE_VERSION_SUFFIX :=
 
-BASE_IMAGE_DIGEST_8.4 := sha256:f6a9fe5772a2a6a529694a3b0c2e5d91ae606777645481487fe12ce5beaf278e
+BASE_IMAGE_DIGEST_8.4 := sha256:f7ff2d21da3352b9ebacb342370980c234d5383c4751217fce22b59fca49cac2
 BASE_IMAGE_DIGEST_8.4-r26 := sha256:c24da39e2aa71f989bfa9431f3ef1b6d168e9492d1965c498a67b77b4d817e0f
 
 # Fail before building when a version or variant has no reviewed pin.
