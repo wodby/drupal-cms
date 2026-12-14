@@ -12,7 +12,7 @@ on:
   pull_request:
 
 env:
-  BASE_IMAGE_REVISION: r26
+  BASE_IMAGE_REVISION: r27
 
 jobs:
   drupal-cms:
